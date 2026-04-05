@@ -12,8 +12,6 @@
     "**/*.ts",
     "**/*.tsx",
     ".expo/types/**/*.ts",
-    "mobile/expo-env.d.ts",
-    "nativewind-env.d.ts",
     "expo-env.d.ts"
   ]
 }
